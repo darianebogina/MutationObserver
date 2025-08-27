@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite + React + TS</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      function addCat() {
+        const gallery = document.getElementById('gallery');
+
+        if (gallery) {
+          // Создаем элемент изображения
+          const img = document.createElement('img');
+          img.src = 'https://cataas.com/cat';
+          img.alt = 'Случайный котик';
+          img.style.maxWidth = '100%';
+          img.style.height = 'auto';
+          img.style.borderRadius = '8px';
+
+          // Добавляем изображение в галерею
+          gallery.appendChild(img);
+        } else {
+          console.error('Блок с id "gallery" не найден');
+        }
+      }
+    </script>
+  </body>
+</html>
